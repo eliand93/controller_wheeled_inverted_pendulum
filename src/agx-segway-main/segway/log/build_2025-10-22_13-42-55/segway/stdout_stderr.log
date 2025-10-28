@@ -1,0 +1,37 @@
+[35m[1mConsolidate compiler generated dependencies of target segway[0m
+[100%] Built target segway
+-- Install configuration: ""
+-- Up-to-date: /home/student/ros2ws/src/agx-segway-main/segway/install/segway/share/segway/balancing_controller.xml
+-- Up-to-date: /home/student/ros2ws/src/agx-segway-main/segway/install/segway/lib/libsegway.so
+-- Up-to-date: /home/student/ros2ws/src/agx-segway-main/segway/install/segway/include
+-- Up-to-date: /home/student/ros2ws/src/agx-segway-main/segway/install/segway/include/segway
+-- Up-to-date: /home/student/ros2ws/src/agx-segway-main/segway/install/segway/include/segway/balancing_controller.hpp
+-- Up-to-date: /home/student/ros2ws/src/agx-segway-main/segway/install/segway/share/segway/urdf
+-- Up-to-date: /home/student/ros2ws/src/agx-segway-main/segway/install/segway/share/segway/urdf/segway.model.xacro
+-- Up-to-date: /home/student/ros2ws/src/agx-segway-main/segway/install/segway/share/segway/urdf/segway.urdf.xacro
+-- Up-to-date: /home/student/ros2ws/src/agx-segway-main/segway/install/segway/share/segway/urdf/segway.agx_ros2.xacro
+-- Up-to-date: /home/student/ros2ws/src/agx-segway-main/segway/install/segway/share/segway/urdf/segway_static.urdf
+-- Up-to-date: /home/student/ros2ws/src/agx-segway-main/segway/install/segway/share/segway/launch
+-- Up-to-date: /home/student/ros2ws/src/agx-segway-main/segway/install/segway/share/segway/launch/segway_scene1.agx
+-- Up-to-date: /home/student/ros2ws/src/agx-segway-main/segway/install/segway/share/segway/launch/segway_scene.agx
+-- Up-to-date: /home/student/ros2ws/src/agx-segway-main/segway/install/segway/share/segway/launch/visualize.launch.py
+-- Up-to-date: /home/student/ros2ws/src/agx-segway-main/segway/install/segway/share/segway/launch/segway_agx.launch.py
+-- Up-to-date: /home/student/ros2ws/src/agx-segway-main/segway/install/segway/share/segway/config
+-- Up-to-date: /home/student/ros2ws/src/agx-segway-main/segway/install/segway/share/segway/config/display.rviz
+-- Up-to-date: /home/student/ros2ws/src/agx-segway-main/segway/install/segway/share/segway/config/controllers.yaml
+-- Up-to-date: /home/student/ros2ws/src/agx-segway-main/segway/install/segway/share/ament_index/resource_index/package_run_dependencies/segway
+-- Up-to-date: /home/student/ros2ws/src/agx-segway-main/segway/install/segway/share/ament_index/resource_index/parent_prefix_path/segway
+-- Up-to-date: /home/student/ros2ws/src/agx-segway-main/segway/install/segway/share/segway/environment/ament_prefix_path.sh
+-- Up-to-date: /home/student/ros2ws/src/agx-segway-main/segway/install/segway/share/segway/environment/ament_prefix_path.dsv
+-- Up-to-date: /home/student/ros2ws/src/agx-segway-main/segway/install/segway/share/segway/environment/path.sh
+-- Up-to-date: /home/student/ros2ws/src/agx-segway-main/segway/install/segway/share/segway/environment/path.dsv
+-- Up-to-date: /home/student/ros2ws/src/agx-segway-main/segway/install/segway/share/segway/local_setup.bash
+-- Up-to-date: /home/student/ros2ws/src/agx-segway-main/segway/install/segway/share/segway/local_setup.sh
+-- Up-to-date: /home/student/ros2ws/src/agx-segway-main/segway/install/segway/share/segway/local_setup.zsh
+-- Up-to-date: /home/student/ros2ws/src/agx-segway-main/segway/install/segway/share/segway/local_setup.dsv
+-- Installing: /home/student/ros2ws/src/agx-segway-main/segway/install/segway/share/segway/package.dsv
+-- Up-to-date: /home/student/ros2ws/src/agx-segway-main/segway/install/segway/share/ament_index/resource_index/packages/segway
+-- Up-to-date: /home/student/ros2ws/src/agx-segway-main/segway/install/segway/share/ament_index/resource_index/controller_interface__pluginlib__plugin/segway
+-- Up-to-date: /home/student/ros2ws/src/agx-segway-main/segway/install/segway/share/segway/cmake/segwayConfig.cmake
+-- Up-to-date: /home/student/ros2ws/src/agx-segway-main/segway/install/segway/share/segway/cmake/segwayConfig-version.cmake
+-- Up-to-date: /home/student/ros2ws/src/agx-segway-main/segway/install/segway/share/segway/package.xml

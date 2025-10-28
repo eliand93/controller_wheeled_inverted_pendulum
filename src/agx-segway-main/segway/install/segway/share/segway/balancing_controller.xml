@@ -1,0 +1,9 @@
+<library path="segway">
+    <class name="segway/BalancingController"
+            type="segway::BalancingController"
+            base_class_type="controller_interface::ControllerInterface">
+        <description>
+            Controller for balancing robot
+        </description>
+    </class>
+</library>

@@ -1,0 +1,41 @@
+[0.012s] Invoking command in '/home/student/ros2ws/src/agx-segway-main/segway/build/segway': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/student/ros2ws/src/agx-segway-main/segway/build/segway -- -j8 -l8
+[0.058s] [35m[1mConsolidate compiler generated dependencies of target segway[0m
+[0.079s] [100%] Built target segway
+[0.093s] Invoked command in '/home/student/ros2ws/src/agx-segway-main/segway/build/segway' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/student/ros2ws/src/agx-segway-main/segway/build/segway -- -j8 -l8
+[0.104s] Invoking command in '/home/student/ros2ws/src/agx-segway-main/segway/build/segway': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/student/ros2ws/src/agx-segway-main/segway/build/segway
+[0.112s] -- Install configuration: ""
+[0.112s] -- Up-to-date: /home/student/ros2ws/src/agx-segway-main/segway/install/segway/share/segway/balancing_controller.xml
+[0.113s] -- Up-to-date: /home/student/ros2ws/src/agx-segway-main/segway/install/segway/lib/libsegway.so
+[0.113s] -- Up-to-date: /home/student/ros2ws/src/agx-segway-main/segway/install/segway/include
+[0.113s] -- Up-to-date: /home/student/ros2ws/src/agx-segway-main/segway/install/segway/include/segway
+[0.113s] -- Up-to-date: /home/student/ros2ws/src/agx-segway-main/segway/install/segway/include/segway/balancing_controller.hpp
+[0.113s] -- Up-to-date: /home/student/ros2ws/src/agx-segway-main/segway/install/segway/share/segway/urdf
+[0.114s] -- Up-to-date: /home/student/ros2ws/src/agx-segway-main/segway/install/segway/share/segway/urdf/segway.model.xacro
+[0.114s] -- Up-to-date: /home/student/ros2ws/src/agx-segway-main/segway/install/segway/share/segway/urdf/segway.urdf.xacro
+[0.114s] -- Up-to-date: /home/student/ros2ws/src/agx-segway-main/segway/install/segway/share/segway/urdf/segway.agx_ros2.xacro
+[0.114s] -- Up-to-date: /home/student/ros2ws/src/agx-segway-main/segway/install/segway/share/segway/urdf/segway_static.urdf
+[0.114s] -- Up-to-date: /home/student/ros2ws/src/agx-segway-main/segway/install/segway/share/segway/launch
+[0.114s] -- Up-to-date: /home/student/ros2ws/src/agx-segway-main/segway/install/segway/share/segway/launch/segway_scene1.agx
+[0.114s] -- Up-to-date: /home/student/ros2ws/src/agx-segway-main/segway/install/segway/share/segway/launch/segway_scene.agx
+[0.114s] -- Up-to-date: /home/student/ros2ws/src/agx-segway-main/segway/install/segway/share/segway/launch/visualize.launch.py
+[0.114s] -- Up-to-date: /home/student/ros2ws/src/agx-segway-main/segway/install/segway/share/segway/launch/segway_agx.launch.py
+[0.114s] -- Up-to-date: /home/student/ros2ws/src/agx-segway-main/segway/install/segway/share/segway/config
+[0.114s] -- Up-to-date: /home/student/ros2ws/src/agx-segway-main/segway/install/segway/share/segway/config/display.rviz
+[0.115s] -- Up-to-date: /home/student/ros2ws/src/agx-segway-main/segway/install/segway/share/segway/config/controllers.yaml
+[0.115s] -- Up-to-date: /home/student/ros2ws/src/agx-segway-main/segway/install/segway/share/ament_index/resource_index/package_run_dependencies/segway
+[0.115s] -- Up-to-date: /home/student/ros2ws/src/agx-segway-main/segway/install/segway/share/ament_index/resource_index/parent_prefix_path/segway
+[0.115s] -- Up-to-date: /home/student/ros2ws/src/agx-segway-main/segway/install/segway/share/segway/environment/ament_prefix_path.sh
+[0.115s] -- Up-to-date: /home/student/ros2ws/src/agx-segway-main/segway/install/segway/share/segway/environment/ament_prefix_path.dsv
+[0.115s] -- Up-to-date: /home/student/ros2ws/src/agx-segway-main/segway/install/segway/share/segway/environment/path.sh
+[0.115s] -- Up-to-date: /home/student/ros2ws/src/agx-segway-main/segway/install/segway/share/segway/environment/path.dsv
+[0.115s] -- Up-to-date: /home/student/ros2ws/src/agx-segway-main/segway/install/segway/share/segway/local_setup.bash
+[0.115s] -- Up-to-date: /home/student/ros2ws/src/agx-segway-main/segway/install/segway/share/segway/local_setup.sh
+[0.115s] -- Up-to-date: /home/student/ros2ws/src/agx-segway-main/segway/install/segway/share/segway/local_setup.zsh
+[0.115s] -- Up-to-date: /home/student/ros2ws/src/agx-segway-main/segway/install/segway/share/segway/local_setup.dsv
+[0.115s] -- Installing: /home/student/ros2ws/src/agx-segway-main/segway/install/segway/share/segway/package.dsv
+[0.115s] -- Up-to-date: /home/student/ros2ws/src/agx-segway-main/segway/install/segway/share/ament_index/resource_index/packages/segway
+[0.116s] -- Up-to-date: /home/student/ros2ws/src/agx-segway-main/segway/install/segway/share/ament_index/resource_index/controller_interface__pluginlib__plugin/segway
+[0.116s] -- Up-to-date: /home/student/ros2ws/src/agx-segway-main/segway/install/segway/share/segway/cmake/segwayConfig.cmake
+[0.116s] -- Up-to-date: /home/student/ros2ws/src/agx-segway-main/segway/install/segway/share/segway/cmake/segwayConfig-version.cmake
+[0.116s] -- Up-to-date: /home/student/ros2ws/src/agx-segway-main/segway/install/segway/share/segway/package.xml
+[0.117s] Invoked command in '/home/student/ros2ws/src/agx-segway-main/segway/build/segway' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/student/ros2ws/src/agx-segway-main/segway/build/segway

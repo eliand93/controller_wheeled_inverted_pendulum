@@ -1,0 +1,10 @@
+/home/student/ros2ws/src/agx-segway-main/segway/build/segway/CMakeFiles/uninstall.dir
+/home/student/ros2ws/src/agx-segway-main/segway/build/segway/CMakeFiles/segway_uninstall.dir
+/home/student/ros2ws/src/agx-segway-main/segway/build/segway/CMakeFiles/segway.dir
+/home/student/ros2ws/src/agx-segway-main/segway/build/segway/CMakeFiles/test.dir
+/home/student/ros2ws/src/agx-segway-main/segway/build/segway/CMakeFiles/edit_cache.dir
+/home/student/ros2ws/src/agx-segway-main/segway/build/segway/CMakeFiles/rebuild_cache.dir
+/home/student/ros2ws/src/agx-segway-main/segway/build/segway/CMakeFiles/list_install_components.dir
+/home/student/ros2ws/src/agx-segway-main/segway/build/segway/CMakeFiles/install.dir
+/home/student/ros2ws/src/agx-segway-main/segway/build/segway/CMakeFiles/install/local.dir
+/home/student/ros2ws/src/agx-segway-main/segway/build/segway/CMakeFiles/install/strip.dir

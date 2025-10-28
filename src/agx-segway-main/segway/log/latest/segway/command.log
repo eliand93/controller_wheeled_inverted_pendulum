@@ -1,0 +1,4 @@
+Invoking command in '/home/student/ros2ws/src/agx-segway-main/segway/build/segway': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/student/ros2ws/src/agx-segway-main/segway/build/segway -- -j8 -l8
+Invoked command in '/home/student/ros2ws/src/agx-segway-main/segway/build/segway' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/student/ros2ws/src/agx-segway-main/segway/build/segway -- -j8 -l8
+Invoking command in '/home/student/ros2ws/src/agx-segway-main/segway/build/segway': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/student/ros2ws/src/agx-segway-main/segway/build/segway
+Invoked command in '/home/student/ros2ws/src/agx-segway-main/segway/build/segway' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/student/ros2ws/src/agx-segway-main/segway/build/segway

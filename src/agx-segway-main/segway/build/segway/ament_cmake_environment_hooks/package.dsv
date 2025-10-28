@@ -1,0 +1,4 @@
+source;share/segway/local_setup.bash
+source;share/segway/local_setup.dsv
+source;share/segway/local_setup.sh
+source;share/segway/local_setup.zsh

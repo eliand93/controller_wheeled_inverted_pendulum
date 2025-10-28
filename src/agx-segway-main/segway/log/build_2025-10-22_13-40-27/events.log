@@ -1,0 +1,347 @@
+[0.000000] (-) TimerEvent: {}
+[0.000732] (segway) JobQueued: {'identifier': 'segway', 'dependencies': OrderedDict()}
+[0.000797] (segway) JobStarted: {'identifier': 'segway'}
+[0.061376] (segway) JobProgress: {'identifier': 'segway', 'progress': 'cmake'}
+[0.074959] (segway) Command: {'cmd': ['/usr/bin/cmake', '/home/student/ros2ws/src/agx-segway-main/segway', '-DCMAKE_INSTALL_PREFIX=/home/student/ros2ws/src/agx-segway-main/segway/install/segway'], 'cwd': '/home/student/ros2ws/src/agx-segway-main/segway/build/segway', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'student'), ('AGX_COLLADA_DEFAULT_LIB_NAME', 'collada14dom'), ('LC_TIME', 'en_US.UTF-8'), ('AGX_STATISTICS_ENABLE', '0'), ('XDG_SESSION_TYPE', 'x11'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/student'), ('OLDPWD', '/home/student/ros2ws/src/agx-segway-main'), ('DESKTOP_SESSION', 'ubuntu'), ('AGX_EXTENDED_PYTHON_MODULES_DIR', '/opt/Algoryx/AGX-2.39.1.2/data/python/modules'), ('ROS_PYTHON_VERSION', '3'), ('AGX_DATA_DIR', '/opt/Algoryx/AGX-2.39.1.2/data'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'en_US.UTF-8'), ('SYSTEMD_EXEC_PID', '1644'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('AGX_LOG_OVERWRITE', '0'), ('AGX_DEPENDENCIES_DIR', '/opt/Algoryx/AGX-2.39.1.2'), ('OSG_FILE_PATH', '/opt/Algoryx/AGX-2.39.1.2/data:/opt/Algoryx/AGX-2.39.1.2/data/textures:/opt/Algoryx/AGX-2.39.1.2/data/models:/opt/Algoryx/AGX-2.39.1.2/data/collada:'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'ibus'), ('LOGNAME', 'student'), ('AGX_FILE_PATH', '/opt/Algoryx/AGX-2.39.1.2:/opt/Algoryx/AGX-2.39.1.2/bin/plugins:/opt/Algoryx/AGX-2.39.1.2/bin/plugins:/opt/Algoryx/AGX-2.39.1.2/data:/opt/Algoryx/AGX-2.39.1.2/data/cfg:/opt/Algoryx/AGX-2.39.1.2/data/python:/opt/Algoryx/AGX-2.39.1.2/data/textures:/opt/Algoryx/AGX-2.39.1.2/data/models:/opt/Algoryx/AGX-2.39.1.2/data/collada:/opt/Algoryx/AGX-2.39.1.2/data/OpenCL:/opt/Algoryx/AGX-2.39.1.2/data/scenes:/opt/Algoryx/AGX-2.39.1.2/data/sceneDemos:/home/student/agx/:'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('LD_LIRARY_PATH', ':/opt/Algoryx/AGX-2.39.1.2/lib:'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'student'), ('TERM', 'xterm-256color'), ('AGX_LOG_FILE', 'agx.log'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/opt/ros/humble/bin:/home/student/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/opt/Algoryx/AGX-2.39.1.2/bin'), ('SESSION_MANAGER', 'local/student-laptop:@/tmp/.ICE-unix/1622,unix/student-laptop:/tmp/.ICE-unix/1622'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'en_US.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/9efde123_b96b_49c8_8f22_8f905efaa684'), ('AGX_DIR', '/opt/Algoryx/AGX-2.39.1.2'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('AGX_PYTHON_MODULES_DIR', '/opt/Algoryx/AGX-2.39.1.2/bin/agxpy'), ('DISPLAY', ':0'), ('AGX_BINARY_DIR', '/opt/Algoryx/AGX-2.39.1.2/bin'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'en_US.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.92'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('AGX_LOG_ENABLED', '0'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'en_US.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('AGX_LOG_LEVEL', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('OSG_LD_LIBRARY_PATH', ':/opt/Algoryx/AGX-2.39.1.2/lib'), ('LC_MEASUREMENT', 'en_US.UTF-8'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('LC_IDENTIFICATION', 'en_US.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/student/ros2ws/src/agx-segway-main/segway/build/segway'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('AGX_PLUGIN_PATH', '/opt/Algoryx/AGX-2.39.1.2/bin/plugins:/opt/Algoryx/AGX-2.39.1.2/bin'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('AGX_CONFIGURATION_FILE', 'settings.cfg'), ('PYTHONPATH', '/opt/Algoryx/AGX-2.39.1.2/bin/agxpy:/opt/Algoryx/AGX-2.39.1.2/data/python/modules:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'en_US.UTF-8'), ('LC_PAPER', 'en_US.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('AGX_STATISTICS_INTERVAL', '10'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.118001] (-) TimerEvent: {}
+[0.218381] (-) TimerEvent: {}
+[0.318772] (-) TimerEvent: {}
+[0.419303] (-) TimerEvent: {}
+[0.519646] (-) TimerEvent: {}
+[0.619974] (-) TimerEvent: {}
+[0.720270] (-) TimerEvent: {}
+[0.820612] (-) TimerEvent: {}
+[0.920968] (-) TimerEvent: {}
+[1.021292] (-) TimerEvent: {}
+[1.121742] (-) TimerEvent: {}
+[1.222978] (-) TimerEvent: {}
+[1.323305] (-) TimerEvent: {}
+[1.423646] (-) TimerEvent: {}
+[1.449877] (segway) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[1.523775] (-) TimerEvent: {}
+[1.624072] (-) TimerEvent: {}
+[1.724707] (-) TimerEvent: {}
+[1.826145] (-) TimerEvent: {}
+[1.926487] (-) TimerEvent: {}
+[2.026874] (-) TimerEvent: {}
+[2.108425] (segway) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[2.126988] (-) TimerEvent: {}
+[2.227297] (-) TimerEvent: {}
+[2.228778] (segway) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[2.327446] (-) TimerEvent: {}
+[2.427841] (-) TimerEvent: {}
+[2.485648] (segway) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[2.494310] (segway) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[2.494803] (segway) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[2.506680] (segway) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[2.528026] (-) TimerEvent: {}
+[2.534496] (segway) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[2.628160] (-) TimerEvent: {}
+[2.687103] (segway) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[2.696059] (segway) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[2.696466] (segway) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[2.696998] (segway) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[2.728344] (-) TimerEvent: {}
+[2.775182] (segway) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[2.828623] (-) TimerEvent: {}
+[2.929263] (-) TimerEvent: {}
+[3.029594] (-) TimerEvent: {}
+[3.081264] (segway) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[3.129707] (-) TimerEvent: {}
+[3.230062] (-) TimerEvent: {}
+[3.311794] (segway) StdoutLine: {'line': b'-- Found rclcpp: 16.0.15 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[3.330192] (-) TimerEvent: {}
+[3.430512] (-) TimerEvent: {}
+[3.530816] (-) TimerEvent: {}
+[3.543895] (segway) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[3.573059] (segway) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[3.585201] (segway) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[3.611020] (segway) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[3.630938] (-) TimerEvent: {}
+[3.632938] (segway) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[3.731102] (-) TimerEvent: {}
+[3.831414] (-) TimerEvent: {}
+[3.849199] (segway) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[3.861421] (segway) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.8 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[3.931601] (-) TimerEvent: {}
+[4.032006] (-) TimerEvent: {}
+[4.132393] (-) TimerEvent: {}
+[4.147142] (segway) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  \n'}
+[4.207970] (segway) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/humble/include  \n'}
+[4.232502] (-) TimerEvent: {}
+[4.263314] (segway) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[4.332696] (-) TimerEvent: {}
+[4.378415] (segway) StdoutLine: {'line': b'-- Looking for pthread.h\n'}
+[4.432836] (-) TimerEvent: {}
+[4.533185] (-) TimerEvent: {}
+[4.625399] (segway) StdoutLine: {'line': b'-- Looking for pthread.h - found\n'}
+[4.625994] (segway) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD\n'}
+[4.633261] (-) TimerEvent: {}
+[4.726829] (segway) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success\n'}
+[4.728146] (segway) StdoutLine: {'line': b'-- Found Threads: TRUE  \n'}
+[4.733370] (-) TimerEvent: {}
+[4.833645] (-) TimerEvent: {}
+[4.933989] (-) TimerEvent: {}
+[5.028549] (segway) StdoutLine: {'line': b'-- Found controller_interface: 2.52.0 (/opt/ros/humble/share/controller_interface/cmake)\n'}
+[5.034100] (-) TimerEvent: {}
+[5.134450] (-) TimerEvent: {}
+[5.234803] (-) TimerEvent: {}
+[5.335119] (-) TimerEvent: {}
+[5.435485] (-) TimerEvent: {}
+[5.518094] (segway) StdoutLine: {'line': b'-- Found urdf: 2.6.1 (/opt/ros/humble/share/urdf/cmake)\n'}
+[5.535657] (-) TimerEvent: {}
+[5.559385] (segway) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)\n'}
+[5.635775] (-) TimerEvent: {}
+[5.736120] (-) TimerEvent: {}
+[5.806721] (segway) StdoutLine: {'line': b"-- Added test 'cppcheck' to perform static code analysis on C / C++ code\n"}
+[5.807006] (segway) StdoutLine: {'line': b'-- Configured cppcheck include dirs: $<BUILD_INTERFACE:/home/student/ros2ws/src/agx-segway-main/segway/include>\n'}
+[5.807116] (segway) StdoutLine: {'line': b'-- Configured cppcheck exclude dirs and/or files: \n'}
+[5.808589] (segway) StdoutLine: {'line': b"-- Added test 'flake8' to check Python code syntax and style conventions\n"}
+[5.810573] (segway) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[5.811938] (segway) StdoutLine: {'line': b"-- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257\n"}
+[5.818364] (segway) StdoutLine: {'line': b"-- Added test 'uncrustify' to check C / C++ code style\n"}
+[5.818569] (segway) StdoutLine: {'line': b'-- Configured uncrustify additional arguments: \n'}
+[5.819793] (segway) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[5.821541] (segway) StdoutLine: {'line': b'-- Configuring done\n'}
+[5.836262] (-) TimerEvent: {}
+[5.892271] (segway) StdoutLine: {'line': b'-- Generating done\n'}
+[5.897562] (segway) StdoutLine: {'line': b'-- Build files have been written to: /home/student/ros2ws/src/agx-segway-main/segway/build/segway\n'}
+[5.909034] (segway) CommandEnded: {'returncode': 0}
+[5.909859] (segway) JobProgress: {'identifier': 'segway', 'progress': 'build'}
+[5.911839] (segway) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/student/ros2ws/src/agx-segway-main/segway/build/segway', '--', '-j8', '-l8'], 'cwd': '/home/student/ros2ws/src/agx-segway-main/segway/build/segway', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'student'), ('AGX_COLLADA_DEFAULT_LIB_NAME', 'collada14dom'), ('LC_TIME', 'en_US.UTF-8'), ('AGX_STATISTICS_ENABLE', '0'), ('XDG_SESSION_TYPE', 'x11'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/student'), ('OLDPWD', '/home/student/ros2ws/src/agx-segway-main'), ('DESKTOP_SESSION', 'ubuntu'), ('AGX_EXTENDED_PYTHON_MODULES_DIR', '/opt/Algoryx/AGX-2.39.1.2/data/python/modules'), ('ROS_PYTHON_VERSION', '3'), ('AGX_DATA_DIR', '/opt/Algoryx/AGX-2.39.1.2/data'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'en_US.UTF-8'), ('SYSTEMD_EXEC_PID', '1644'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('AGX_LOG_OVERWRITE', '0'), ('AGX_DEPENDENCIES_DIR', '/opt/Algoryx/AGX-2.39.1.2'), ('OSG_FILE_PATH', '/opt/Algoryx/AGX-2.39.1.2/data:/opt/Algoryx/AGX-2.39.1.2/data/textures:/opt/Algoryx/AGX-2.39.1.2/data/models:/opt/Algoryx/AGX-2.39.1.2/data/collada:'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'ibus'), ('LOGNAME', 'student'), ('AGX_FILE_PATH', '/opt/Algoryx/AGX-2.39.1.2:/opt/Algoryx/AGX-2.39.1.2/bin/plugins:/opt/Algoryx/AGX-2.39.1.2/bin/plugins:/opt/Algoryx/AGX-2.39.1.2/data:/opt/Algoryx/AGX-2.39.1.2/data/cfg:/opt/Algoryx/AGX-2.39.1.2/data/python:/opt/Algoryx/AGX-2.39.1.2/data/textures:/opt/Algoryx/AGX-2.39.1.2/data/models:/opt/Algoryx/AGX-2.39.1.2/data/collada:/opt/Algoryx/AGX-2.39.1.2/data/OpenCL:/opt/Algoryx/AGX-2.39.1.2/data/scenes:/opt/Algoryx/AGX-2.39.1.2/data/sceneDemos:/home/student/agx/:'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('LD_LIRARY_PATH', ':/opt/Algoryx/AGX-2.39.1.2/lib:'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'student'), ('TERM', 'xterm-256color'), ('AGX_LOG_FILE', 'agx.log'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/opt/ros/humble/bin:/home/student/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/opt/Algoryx/AGX-2.39.1.2/bin'), ('SESSION_MANAGER', 'local/student-laptop:@/tmp/.ICE-unix/1622,unix/student-laptop:/tmp/.ICE-unix/1622'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'en_US.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/9efde123_b96b_49c8_8f22_8f905efaa684'), ('AGX_DIR', '/opt/Algoryx/AGX-2.39.1.2'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('AGX_PYTHON_MODULES_DIR', '/opt/Algoryx/AGX-2.39.1.2/bin/agxpy'), ('DISPLAY', ':0'), ('AGX_BINARY_DIR', '/opt/Algoryx/AGX-2.39.1.2/bin'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'en_US.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.92'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('AGX_LOG_ENABLED', '0'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'en_US.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('AGX_LOG_LEVEL', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('OSG_LD_LIBRARY_PATH', ':/opt/Algoryx/AGX-2.39.1.2/lib'), ('LC_MEASUREMENT', 'en_US.UTF-8'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('LC_IDENTIFICATION', 'en_US.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/student/ros2ws/src/agx-segway-main/segway/build/segway'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('AGX_PLUGIN_PATH', '/opt/Algoryx/AGX-2.39.1.2/bin/plugins:/opt/Algoryx/AGX-2.39.1.2/bin'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('AGX_CONFIGURATION_FILE', 'settings.cfg'), ('PYTHONPATH', '/opt/Algoryx/AGX-2.39.1.2/bin/agxpy:/opt/Algoryx/AGX-2.39.1.2/data/python/modules:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'en_US.UTF-8'), ('LC_PAPER', 'en_US.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('AGX_STATISTICS_INTERVAL', '10'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[5.936379] (-) TimerEvent: {}
+[5.971906] (segway) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/segway.dir/src/balancing_controller.cpp.o\x1b[0m\n'}
+[6.036569] (-) TimerEvent: {}
+[6.136972] (-) TimerEvent: {}
+[6.237437] (-) TimerEvent: {}
+[6.338022] (-) TimerEvent: {}
+[6.438420] (-) TimerEvent: {}
+[6.538822] (-) TimerEvent: {}
+[6.639378] (-) TimerEvent: {}
+[6.739778] (-) TimerEvent: {}
+[6.840180] (-) TimerEvent: {}
+[6.940583] (-) TimerEvent: {}
+[7.040988] (-) TimerEvent: {}
+[7.141360] (-) TimerEvent: {}
+[7.241757] (-) TimerEvent: {}
+[7.342159] (-) TimerEvent: {}
+[7.442531] (-) TimerEvent: {}
+[7.542931] (-) TimerEvent: {}
+[7.643355] (-) TimerEvent: {}
+[7.743759] (-) TimerEvent: {}
+[7.844163] (-) TimerEvent: {}
+[7.944564] (-) TimerEvent: {}
+[8.044966] (-) TimerEvent: {}
+[8.145482] (-) TimerEvent: {}
+[8.246160] (-) TimerEvent: {}
+[8.346555] (-) TimerEvent: {}
+[8.446958] (-) TimerEvent: {}
+[8.547383] (-) TimerEvent: {}
+[8.647743] (-) TimerEvent: {}
+[8.748093] (-) TimerEvent: {}
+[8.848445] (-) TimerEvent: {}
+[8.949026] (-) TimerEvent: {}
+[9.049449] (-) TimerEvent: {}
+[9.149851] (-) TimerEvent: {}
+[9.250229] (-) TimerEvent: {}
+[9.350627] (-) TimerEvent: {}
+[9.450976] (-) TimerEvent: {}
+[9.551322] (-) TimerEvent: {}
+[9.651708] (-) TimerEvent: {}
+[9.752125] (-) TimerEvent: {}
+[9.852529] (-) TimerEvent: {}
+[9.952930] (-) TimerEvent: {}
+[10.053355] (-) TimerEvent: {}
+[10.153696] (-) TimerEvent: {}
+[10.254034] (-) TimerEvent: {}
+[10.354368] (-) TimerEvent: {}
+[10.454686] (-) TimerEvent: {}
+[10.555017] (-) TimerEvent: {}
+[10.655367] (-) TimerEvent: {}
+[10.755681] (-) TimerEvent: {}
+[10.856002] (-) TimerEvent: {}
+[10.956369] (-) TimerEvent: {}
+[11.056689] (-) TimerEvent: {}
+[11.157012] (-) TimerEvent: {}
+[11.257374] (-) TimerEvent: {}
+[11.357698] (-) TimerEvent: {}
+[11.458016] (-) TimerEvent: {}
+[11.558380] (-) TimerEvent: {}
+[11.658697] (-) TimerEvent: {}
+[11.759013] (-) TimerEvent: {}
+[11.859371] (-) TimerEvent: {}
+[11.959699] (-) TimerEvent: {}
+[12.060028] (-) TimerEvent: {}
+[12.160382] (-) TimerEvent: {}
+[12.260711] (-) TimerEvent: {}
+[12.361039] (-) TimerEvent: {}
+[12.461405] (-) TimerEvent: {}
+[12.561735] (-) TimerEvent: {}
+[12.662059] (-) TimerEvent: {}
+[12.730251] (segway) StderrLine: {'line': b'\x1b[01m\x1b[K/home/student/ros2ws/src/agx-segway-main/segway/src/balancing_controller.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvirtual controller_interface::CallbackReturn segway::BalancingController::on_configure(const rclcpp_lifecycle::State&)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[12.730511] (segway) StderrLine: {'line': b'\x1b[01m\x1b[K/home/student/ros2ws/src/agx-segway-main/segway/src/balancing_controller.cpp:30:107:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Kprevious_state\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[12.730622] (segway) StderrLine: {'line': b'   30 |     controller_interface::CallbackReturn BalancingController::on_configure(\x1b[01;35m\x1b[Kconst rclcpp_lifecycle::State& previous_state\x1b[m\x1b[K){\n'}
+[12.730719] (segway) StderrLine: {'line': b'      |                                                                            \x1b[01;35m\x1b[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[12.736250] (segway) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/logging.hpp:24\x1b[m\x1b[K,\n'}
+[12.736377] (segway) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40\x1b[m\x1b[K,\n'}
+[12.736450] (segway) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24\x1b[m\x1b[K,\n'}
+[12.736517] (segway) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20\x1b[m\x1b[K,\n'}
+[12.736581] (segway) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25\x1b[m\x1b[K,\n'}
+[12.736655] (segway) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18\x1b[m\x1b[K,\n'}
+[12.736717] (segway) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20\x1b[m\x1b[K,\n'}
+[12.736777] (segway) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37\x1b[m\x1b[K,\n'}
+[12.736838] (segway) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25\x1b[m\x1b[K,\n'}
+[12.736899] (segway) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21\x1b[m\x1b[K,\n'}
+[12.736958] (segway) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155\x1b[m\x1b[K,\n'}
+[12.737017] (segway) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/controller_interface/controller_interface/controller_interface_base.hpp:28\x1b[m\x1b[K,\n'}
+[12.737082] (segway) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/controller_interface/controller_interface/controller_interface.hpp:22\x1b[m\x1b[K,\n'}
+[12.737172] (segway) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/student/ros2ws/src/agx-segway-main/segway/include/segway/balancing_controller.hpp:8\x1b[m\x1b[K,\n'}
+[12.737239] (segway) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/student/ros2ws/src/agx-segway-main/segway/src/balancing_controller.cpp:1\x1b[m\x1b[K:\n'}
+[12.737296] (segway) StderrLine: {'line': b'\x1b[01m\x1b[K/home/student/ros2ws/src/agx-segway-main/segway/src/balancing_controller.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvirtual controller_interface::CallbackReturn segway::BalancingController::on_activate(const rclcpp_lifecycle::State&)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[12.737354] (segway) StderrLine: {'line': b'\x1b[01m\x1b[K/home/student/ros2ws/src/agx-segway-main/segway/src/balancing_controller.cpp:113:38:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kformat \xe2\x80\x98\x1b[01m\x1b[K%zu\x1b[m\x1b[K\xe2\x80\x99 expects argument of type \xe2\x80\x98\x1b[01m\x1b[Ksize_t\x1b[m\x1b[K\xe2\x80\x99, but argument 5 has type \xe2\x80\x98\x1b[01m\x1b[Kunsigned int\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wformat=\x07-Wformat=\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[12.737416] (segway) StderrLine: {'line': b'  113 |                 RCLCPP_ERROR(logger, \x1b[01;35m\x1b[K"Expected %zu \'%s\' state interfaces, got %zu."\x1b[m\x1b[K, \x1b[32m\x1b[Knum_joints_\x1b[m\x1b[K, interface.c_str(), joint_state_interface_[index].size());\n'}
+[12.737473] (segway) StderrLine: {'line': b'      |                                      \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K  \x1b[32m\x1b[K~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[12.737529] (segway) StderrLine: {'line': b'      |                                                                                      \x1b[32m\x1b[K|\x1b[m\x1b[K\n'}
+[12.737584] (segway) StderrLine: {'line': b'      |                                                                                      \x1b[32m\x1b[Kunsigned int\x1b[m\x1b[K\n'}
+[12.737640] (segway) StderrLine: {'line': b'\x1b[01m\x1b[K/home/student/ros2ws/src/agx-segway-main/segway/src/balancing_controller.cpp:113:50:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kformat string is defined here\n'}
+[12.737696] (segway) StderrLine: {'line': b'  113 |                 RCLCPP_ERROR(logger, "Expected \x1b[01;36m\x1b[K%zu\x1b[m\x1b[K \'%s\' state interfaces, got %zu.", num_joints_, interface.c_str(), joint_state_interface_[index].size());\n'}
+[12.737757] (segway) StderrLine: {'line': b'      |                                                \x1b[01;36m\x1b[K~~^\x1b[m\x1b[K\n'}
+[12.737814] (segway) StderrLine: {'line': b'      |                                                  \x1b[01;36m\x1b[K|\x1b[m\x1b[K\n'}
+[12.737868] (segway) StderrLine: {'line': b'      |                                                  \x1b[01;36m\x1b[Klong unsigned int\x1b[m\x1b[K\n'}
+[12.737929] (segway) StderrLine: {'line': b'      |                                                \x1b[32m\x1b[K%u\x1b[m\x1b[K\n'}
+[12.762138] (-) TimerEvent: {}
+[12.862457] (-) TimerEvent: {}
+[12.962840] (-) TimerEvent: {}
+[13.063198] (-) TimerEvent: {}
+[13.163512] (-) TimerEvent: {}
+[13.263826] (-) TimerEvent: {}
+[13.364142] (-) TimerEvent: {}
+[13.464460] (-) TimerEvent: {}
+[13.564786] (-) TimerEvent: {}
+[13.665124] (-) TimerEvent: {}
+[13.765445] (-) TimerEvent: {}
+[13.865756] (-) TimerEvent: {}
+[13.966108] (-) TimerEvent: {}
+[14.066435] (-) TimerEvent: {}
+[14.166749] (-) TimerEvent: {}
+[14.267069] (-) TimerEvent: {}
+[14.367407] (-) TimerEvent: {}
+[14.467732] (-) TimerEvent: {}
+[14.568054] (-) TimerEvent: {}
+[14.668422] (-) TimerEvent: {}
+[14.768740] (-) TimerEvent: {}
+[14.869060] (-) TimerEvent: {}
+[14.969414] (-) TimerEvent: {}
+[15.069735] (-) TimerEvent: {}
+[15.170056] (-) TimerEvent: {}
+[15.270403] (-) TimerEvent: {}
+[15.370719] (-) TimerEvent: {}
+[15.471054] (-) TimerEvent: {}
+[15.571392] (-) TimerEvent: {}
+[15.671715] (-) TimerEvent: {}
+[15.772041] (-) TimerEvent: {}
+[15.872406] (-) TimerEvent: {}
+[15.972768] (-) TimerEvent: {}
+[16.073154] (-) TimerEvent: {}
+[16.173466] (-) TimerEvent: {}
+[16.273785] (-) TimerEvent: {}
+[16.374112] (-) TimerEvent: {}
+[16.474426] (-) TimerEvent: {}
+[16.574728] (-) TimerEvent: {}
+[16.675036] (-) TimerEvent: {}
+[16.775387] (-) TimerEvent: {}
+[16.875695] (-) TimerEvent: {}
+[16.975998] (-) TimerEvent: {}
+[17.076336] (-) TimerEvent: {}
+[17.176638] (-) TimerEvent: {}
+[17.276946] (-) TimerEvent: {}
+[17.377265] (-) TimerEvent: {}
+[17.477564] (-) TimerEvent: {}
+[17.577867] (-) TimerEvent: {}
+[17.678172] (-) TimerEvent: {}
+[17.778477] (-) TimerEvent: {}
+[17.878782] (-) TimerEvent: {}
+[17.979110] (-) TimerEvent: {}
+[18.079435] (-) TimerEvent: {}
+[18.179755] (-) TimerEvent: {}
+[18.280071] (-) TimerEvent: {}
+[18.380418] (-) TimerEvent: {}
+[18.480739] (-) TimerEvent: {}
+[18.581062] (-) TimerEvent: {}
+[18.681417] (-) TimerEvent: {}
+[18.781738] (-) TimerEvent: {}
+[18.882044] (-) TimerEvent: {}
+[18.982382] (-) TimerEvent: {}
+[19.082690] (-) TimerEvent: {}
+[19.183057] (-) TimerEvent: {}
+[19.283473] (-) TimerEvent: {}
+[19.383816] (-) TimerEvent: {}
+[19.484135] (-) TimerEvent: {}
+[19.584456] (-) TimerEvent: {}
+[19.684812] (-) TimerEvent: {}
+[19.785189] (-) TimerEvent: {}
+[19.885530] (-) TimerEvent: {}
+[19.913637] (segway) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX shared library libsegway.so\x1b[0m\n'}
+[19.985724] (-) TimerEvent: {}
+[20.086090] (-) TimerEvent: {}
+[20.186476] (-) TimerEvent: {}
+[20.286888] (-) TimerEvent: {}
+[20.387317] (-) TimerEvent: {}
+[20.487785] (-) TimerEvent: {}
+[20.588379] (-) TimerEvent: {}
+[20.688727] (-) TimerEvent: {}
+[20.789136] (-) TimerEvent: {}
+[20.889536] (-) TimerEvent: {}
+[20.989892] (-) TimerEvent: {}
+[21.090269] (-) TimerEvent: {}
+[21.190662] (-) TimerEvent: {}
+[21.291052] (-) TimerEvent: {}
+[21.391465] (-) TimerEvent: {}
+[21.491807] (-) TimerEvent: {}
+[21.587010] (segway) StdoutLine: {'line': b'[100%] Built target segway\n'}
+[21.591901] (-) TimerEvent: {}
+[21.599029] (segway) CommandEnded: {'returncode': 0}
+[21.600023] (segway) JobProgress: {'identifier': 'segway', 'progress': 'install'}
+[21.609904] (segway) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/student/ros2ws/src/agx-segway-main/segway/build/segway'], 'cwd': '/home/student/ros2ws/src/agx-segway-main/segway/build/segway', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'student'), ('AGX_COLLADA_DEFAULT_LIB_NAME', 'collada14dom'), ('LC_TIME', 'en_US.UTF-8'), ('AGX_STATISTICS_ENABLE', '0'), ('XDG_SESSION_TYPE', 'x11'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/student'), ('OLDPWD', '/home/student/ros2ws/src/agx-segway-main'), ('DESKTOP_SESSION', 'ubuntu'), ('AGX_EXTENDED_PYTHON_MODULES_DIR', '/opt/Algoryx/AGX-2.39.1.2/data/python/modules'), ('ROS_PYTHON_VERSION', '3'), ('AGX_DATA_DIR', '/opt/Algoryx/AGX-2.39.1.2/data'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'en_US.UTF-8'), ('SYSTEMD_EXEC_PID', '1644'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('AGX_LOG_OVERWRITE', '0'), ('AGX_DEPENDENCIES_DIR', '/opt/Algoryx/AGX-2.39.1.2'), ('OSG_FILE_PATH', '/opt/Algoryx/AGX-2.39.1.2/data:/opt/Algoryx/AGX-2.39.1.2/data/textures:/opt/Algoryx/AGX-2.39.1.2/data/models:/opt/Algoryx/AGX-2.39.1.2/data/collada:'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'ibus'), ('LOGNAME', 'student'), ('AGX_FILE_PATH', '/opt/Algoryx/AGX-2.39.1.2:/opt/Algoryx/AGX-2.39.1.2/bin/plugins:/opt/Algoryx/AGX-2.39.1.2/bin/plugins:/opt/Algoryx/AGX-2.39.1.2/data:/opt/Algoryx/AGX-2.39.1.2/data/cfg:/opt/Algoryx/AGX-2.39.1.2/data/python:/opt/Algoryx/AGX-2.39.1.2/data/textures:/opt/Algoryx/AGX-2.39.1.2/data/models:/opt/Algoryx/AGX-2.39.1.2/data/collada:/opt/Algoryx/AGX-2.39.1.2/data/OpenCL:/opt/Algoryx/AGX-2.39.1.2/data/scenes:/opt/Algoryx/AGX-2.39.1.2/data/sceneDemos:/home/student/agx/:'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('LD_LIRARY_PATH', ':/opt/Algoryx/AGX-2.39.1.2/lib:'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'student'), ('TERM', 'xterm-256color'), ('AGX_LOG_FILE', 'agx.log'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/opt/ros/humble/bin:/home/student/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/opt/Algoryx/AGX-2.39.1.2/bin'), ('SESSION_MANAGER', 'local/student-laptop:@/tmp/.ICE-unix/1622,unix/student-laptop:/tmp/.ICE-unix/1622'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'en_US.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/9efde123_b96b_49c8_8f22_8f905efaa684'), ('AGX_DIR', '/opt/Algoryx/AGX-2.39.1.2'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('AGX_PYTHON_MODULES_DIR', '/opt/Algoryx/AGX-2.39.1.2/bin/agxpy'), ('DISPLAY', ':0'), ('AGX_BINARY_DIR', '/opt/Algoryx/AGX-2.39.1.2/bin'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'en_US.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.92'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('AGX_LOG_ENABLED', '0'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'en_US.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('AGX_LOG_LEVEL', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('OSG_LD_LIBRARY_PATH', ':/opt/Algoryx/AGX-2.39.1.2/lib'), ('LC_MEASUREMENT', 'en_US.UTF-8'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('LC_IDENTIFICATION', 'en_US.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/student/ros2ws/src/agx-segway-main/segway/build/segway'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('AGX_PLUGIN_PATH', '/opt/Algoryx/AGX-2.39.1.2/bin/plugins:/opt/Algoryx/AGX-2.39.1.2/bin'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('AGX_CONFIGURATION_FILE', 'settings.cfg'), ('PYTHONPATH', '/opt/Algoryx/AGX-2.39.1.2/bin/agxpy:/opt/Algoryx/AGX-2.39.1.2/data/python/modules:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'en_US.UTF-8'), ('LC_PAPER', 'en_US.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('AGX_STATISTICS_INTERVAL', '10'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[21.617847] (segway) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[21.618099] (segway) StdoutLine: {'line': b'-- Installing: /home/student/ros2ws/src/agx-segway-main/segway/install/segway/share/segway/balancing_controller.xml\n'}
+[21.622170] (segway) StdoutLine: {'line': b'-- Installing: /home/student/ros2ws/src/agx-segway-main/segway/install/segway/lib/libsegway.so\n'}
+[21.628751] (segway) StdoutLine: {'line': b'-- Set runtime path of "/home/student/ros2ws/src/agx-segway-main/segway/install/segway/lib/libsegway.so" to ""\n'}
+[21.629050] (segway) StdoutLine: {'line': b'-- Installing: /home/student/ros2ws/src/agx-segway-main/segway/install/segway/include\n'}
+[21.629265] (segway) StdoutLine: {'line': b'-- Installing: /home/student/ros2ws/src/agx-segway-main/segway/install/segway/include/segway\n'}
+[21.629399] (segway) StdoutLine: {'line': b'-- Installing: /home/student/ros2ws/src/agx-segway-main/segway/install/segway/include/segway/balancing_controller.hpp\n'}
+[21.629511] (segway) StdoutLine: {'line': b'-- Installing: /home/student/ros2ws/src/agx-segway-main/segway/install/segway/share/segway/urdf\n'}
+[21.629611] (segway) StdoutLine: {'line': b'-- Installing: /home/student/ros2ws/src/agx-segway-main/segway/install/segway/share/segway/urdf/segway.model.xacro\n'}
+[21.642529] (segway) StdoutLine: {'line': b'-- Installing: /home/student/ros2ws/src/agx-segway-main/segway/install/segway/share/segway/urdf/segway.urdf.xacro\n'}
+[21.651658] (segway) StdoutLine: {'line': b'-- Installing: /home/student/ros2ws/src/agx-segway-main/segway/install/segway/share/segway/urdf/segway.agx_ros2.xacro\n'}
+[21.667622] (segway) StdoutLine: {'line': b'-- Installing: /home/student/ros2ws/src/agx-segway-main/segway/install/segway/share/segway/urdf/segway_static.urdf\n'}
+[21.676045] (segway) StdoutLine: {'line': b'-- Installing: /home/student/ros2ws/src/agx-segway-main/segway/install/segway/share/segway/launch\n'}
+[21.676354] (segway) StdoutLine: {'line': b'-- Installing: /home/student/ros2ws/src/agx-segway-main/segway/install/segway/share/segway/launch/segway_scene1.agx\n'}
+[21.692097] (-) TimerEvent: {}
+[21.692696] (segway) StdoutLine: {'line': b'-- Installing: /home/student/ros2ws/src/agx-segway-main/segway/install/segway/share/segway/launch/segway_scene.agx\n'}
+[21.711266] (segway) StdoutLine: {'line': b'-- Installing: /home/student/ros2ws/src/agx-segway-main/segway/install/segway/share/segway/launch/visualize.launch.py\n'}
+[21.711770] (segway) StdoutLine: {'line': b'-- Installing: /home/student/ros2ws/src/agx-segway-main/segway/install/segway/share/segway/launch/segway_agx.launch.py\n'}
+[21.719753] (segway) StdoutLine: {'line': b'-- Installing: /home/student/ros2ws/src/agx-segway-main/segway/install/segway/share/segway/config\n'}
+[21.720001] (segway) StdoutLine: {'line': b'-- Installing: /home/student/ros2ws/src/agx-segway-main/segway/install/segway/share/segway/config/display.rviz\n'}
+[21.720439] (segway) StdoutLine: {'line': b'-- Installing: /home/student/ros2ws/src/agx-segway-main/segway/install/segway/share/segway/config/controllers.yaml\n'}
+[21.730605] (segway) StdoutLine: {'line': b'-- Installing: /home/student/ros2ws/src/agx-segway-main/segway/install/segway/share/ament_index/resource_index/package_run_dependencies/segway\n'}
+[21.731147] (segway) StdoutLine: {'line': b'-- Installing: /home/student/ros2ws/src/agx-segway-main/segway/install/segway/share/ament_index/resource_index/parent_prefix_path/segway\n'}
+[21.731633] (segway) StdoutLine: {'line': b'-- Installing: /home/student/ros2ws/src/agx-segway-main/segway/install/segway/share/segway/environment/ament_prefix_path.sh\n'}
+[21.732102] (segway) StdoutLine: {'line': b'-- Installing: /home/student/ros2ws/src/agx-segway-main/segway/install/segway/share/segway/environment/ament_prefix_path.dsv\n'}
+[21.732617] (segway) StdoutLine: {'line': b'-- Installing: /home/student/ros2ws/src/agx-segway-main/segway/install/segway/share/segway/environment/path.sh\n'}
+[21.733110] (segway) StdoutLine: {'line': b'-- Installing: /home/student/ros2ws/src/agx-segway-main/segway/install/segway/share/segway/environment/path.dsv\n'}
+[21.733451] (segway) StdoutLine: {'line': b'-- Installing: /home/student/ros2ws/src/agx-segway-main/segway/install/segway/share/segway/local_setup.bash\n'}
+[21.733761] (segway) StdoutLine: {'line': b'-- Installing: /home/student/ros2ws/src/agx-segway-main/segway/install/segway/share/segway/local_setup.sh\n'}
+[21.734130] (segway) StdoutLine: {'line': b'-- Installing: /home/student/ros2ws/src/agx-segway-main/segway/install/segway/share/segway/local_setup.zsh\n'}
+[21.734470] (segway) StdoutLine: {'line': b'-- Installing: /home/student/ros2ws/src/agx-segway-main/segway/install/segway/share/segway/local_setup.dsv\n'}
+[21.734806] (segway) StdoutLine: {'line': b'-- Installing: /home/student/ros2ws/src/agx-segway-main/segway/install/segway/share/segway/package.dsv\n'}
+[21.735355] (segway) StdoutLine: {'line': b'-- Installing: /home/student/ros2ws/src/agx-segway-main/segway/install/segway/share/ament_index/resource_index/packages/segway\n'}
+[21.735864] (segway) StdoutLine: {'line': b'-- Installing: /home/student/ros2ws/src/agx-segway-main/segway/install/segway/share/ament_index/resource_index/controller_interface__pluginlib__plugin/segway\n'}
+[21.736472] (segway) StdoutLine: {'line': b'-- Installing: /home/student/ros2ws/src/agx-segway-main/segway/install/segway/share/segway/cmake/segwayConfig.cmake\n'}
+[21.736891] (segway) StdoutLine: {'line': b'-- Installing: /home/student/ros2ws/src/agx-segway-main/segway/install/segway/share/segway/cmake/segwayConfig-version.cmake\n'}
+[21.737092] (segway) StdoutLine: {'line': b'-- Installing: /home/student/ros2ws/src/agx-segway-main/segway/install/segway/share/segway/package.xml\n'}
+[21.739899] (segway) CommandEnded: {'returncode': 0}
+[21.792187] (-) TimerEvent: {}
+[21.892514] (-) TimerEvent: {}
+[21.906537] (segway) JobEnded: {'identifier': 'segway', 'rc': 0}
+[21.907264] (-) EventReactorShutdown: {}
